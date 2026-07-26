@@ -1,0 +1,33 @@
+# --- Ambiente virtuale ---
+# Non va mai versionato: contiene binari e pacchetti installati, ricreabile con requirements.txt
+venv/
+
+# --- Variabili d'ambiente ---
+# Contiene SECRET_KEY e altri segreti: se finisce su GitHub, chiunque può firmare JWT falsi
+.env
+
+# --- Database locale ---
+# File SQLite generato in locale: contiene dati (utenti, password hashate) che non vanno su Git
+app.db
+
+# --- Cache Python ---
+# Bytecode compilato automaticamente da Python, rigenerato ad ogni esecuzione
+__pycache__/
+*.pyc
+*.pyo
+
+# --- File di editor/IDE ---
+# Cartella di configurazione di VS Code (se usi impostazioni locali specifiche)
+.vscode/
+# File di configurazione di PyCharm/IntelliJ
+.idea/
+
+# --- File di sistema ---
+# File generato automaticamente da macOS nelle cartelle
+.DS_Store
+# File generato da Windows quando si esplorano le cartelle
+Thumbs.db
+
+# --- Log ---
+# Eventuali file di log generati durante lo sviluppo/debug
+*.log
